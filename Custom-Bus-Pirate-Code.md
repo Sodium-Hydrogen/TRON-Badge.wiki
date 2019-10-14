@@ -1,0 +1,2 @@
+Due to the different components I used when creating this badge the 5v power rail takes twice as long to reach tolerance. To fix this if you want to compile and use the [community firmware](https://github.com/BusPirate/Bus_Pirate), you will need to change the delay after `bp_enable_voltage_regulator();` to 4 ms. Which can be found [here](https://github.com/BusPirate/Bus_Pirate/blob/master/Firmware/proc_menu.c#L2176) in the `proc_menu.c` file.<br><br>
+I also used a different serial bridge controller so you will need to use the custom pirate loader included in this repository.
